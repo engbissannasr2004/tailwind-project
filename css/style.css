@@ -1,0 +1,23 @@
+body{
+    background-color:#0f172a;
+}
+
+.part{
+    color:#2edad6;
+}
+a:hover{
+    color:#fff;
+}
+.part2{
+    color:#2edad6;
+}
+.icons:hover{
+    color:#2edad6;
+}
+.part3{
+    background-color: #2edad6;
+}
+.part3:hover{
+    background-color: rgb(251, 120, 38);
+
+}
